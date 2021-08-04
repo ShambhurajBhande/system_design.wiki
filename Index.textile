@@ -70,3 +70,5 @@ Lamda Functions
 Functional Programming
 REST Assured
 Scalability Availability Stability> 
+Distributed Transactions
+Database transaction management- Locks
